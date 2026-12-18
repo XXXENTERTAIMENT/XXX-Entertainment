@@ -1,0 +1,138 @@
+
+https://literate-capybara-vp74764gw9gpf6qgq-8080.app.github.dev/<9!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>XXX Entertainment Notes</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial;background:#f2f5fa;color:#17213b}
+header{background:#101a35;color:white;padding:25px 15px;text-align:center}
+header h1{color:#00dfa0;margin:0;font-size:25px}
+nav{background:#18284b;padding:15px;text-align:center}
+nav a{color:white;text-decoration:none;margin:10px;font-size:14px}
+.hero{text-align:center;padding:35px 15px;background:#e2f8f1}
+.hero h2{color:#101a35}
+.search{width:90%;max-width:450px;padding:14px;border:1px solid #bbb;border-radius:9px}
+.subjects{padding:20px;max-width:850px;margin:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:13px}
+.card{background:white;padding:18px 12px;border-radius:12px;box-shadow:0 3px 12px #ddd;text-align:center}
+.card .emoji{font-size:30px}
+.card h3{font-size:15px}
+.card button{background:#009c70;color:white;border:0;padding:10px;border-radius:7px}
+.section{padding:20px}
+footer{background:#101a35;color:white;text-align:center;padding:20px}
+</style>
+</head>
+<body>
+
+<header>
+<h1>XXX ENTERTAINMENT</h1>
+<p>Study Notes & Learning Resources</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#subjects">Subjects</a>
+<a href="#about">About</a>
+</nav>
+
+<div class="hero">
+<h2>Welcome to Your Study Hub</h2>
+<p>Learn More. Study Better. Achieve More.</p>
+<input class="search" id="search" placeholder="Search your subject..." oninput="searchSubjects()">
+</div>
+
+<section class="subjects" id="subjects">
+<h2>📚 Health Sciences Subjects</h2>
+<div class="grid" id="subjectList">
+
+<div class="card"><div class="emoji">🫀</div><h3>Anatomy and Physiology</h3><button onclick="openSubject('Anatomy and Physiology')">View Notes</button></div>
+
+<div class="card"><div class="emoji">🦴</div><h3>General Anatomy</h3><button onclick="openSubject('General Anatomy')">View Notes</button></div>
+
+<div class="card"><div class="emoji">🦷</div><h3>Oral Anatomy</h3><button onclick="openSubject('Oral Anatomy')">View Notes</button></div>
+
+<div class="card"><div class="emoji">🦠</div><h3>Microbiology and Parasitology</h3><button onclick="openSubject('Microbiology and Parasitology')">View Notes</button></div>
+
+<div class="card"><div class="emoji">🧼</div><h3>Infection Prevention and Control</h3><button onclick="openSubject('Infection Prevention and Control')">View Notes</button></div>
+
+<div class="card"><div class="emoji">⚖️</div><h3>Medical Ethics and Professionalism</h3><button onclick="openSubject('Medical Ethics and Professionalism')">View Notes</button></div>
+
+<div class="card"><div class="emoji">💬</div><h3>Communication Skills</h3><button onclick="openSubject('Communication Skills')">View Notes</button></div>
+
+<div class="card"><div class="emoji">🏥</div><h3>Clinical Dentistry</h3><button onclick="openSubject('Clinical Dentistry')">View Notes</button></div>
+
+</div>
+<p id="noResults" style="display:none">No subjects found.</p>
+</section>
+
+<section class="section" id="about">
+<h2>About XXX Entertainment</h2>
+<p>A learning platform providing educational notes and revision resources for health science students.</p>
+</section>
+
+<footer>
+<p>© 2026 XXX Entertainment</p>
+<p>Learn • Grow • Succeed</p>
+</footer>
+
+<script>
+function searchSubjects(){
+let q=document.getElementById('search').value.toLowerCase();
+let cards=document.querySelectorAll('.card');
+let count=0;
+cards.forEach(card=>{
+let match=card.innerText.toLowerCase().includes(q);
+card.style.display=match?'block':'none';
+if(match)count++;
+});
+document.getElementById('noResults').style.display=count?'none':'block';
+}
+function openSubject(subject){
+alert(subject+' selected. Notes will be added here.');
+}
+</script>
+
+<section id="notes" style="padding:20px;background:#101827;color:white;border-radius:15px;margin:20px;">
+      <h2>📚 Study Notes</h2>
+        <p>Choose your subject to access study materials.</p>
+
+          <input id="searchNotes" type="text" placeholder="Search notes..."
+            style="width:100%;padding:12px;border-radius:8px;">
+
+              <div id="notesList"></div>
+              </section>
+
+              <script>
+              const subjects = [
+              "Anatomy and Physiology",
+              "Oral Anatomy and Physiology",
+              "Microbiology and Parasitology",
+              "Infection Prevention and Control",
+              "Medical Ethics and Professionalism",
+              "Communication Skills and Customer Care",
+              "Computer Applications",
+              "Clinical Dentistry"
+              ];
+
+              const notesList = document.getElementById("notesList");
+
+              subjects.forEach(subject => {
+                notesList.innerHTML += `
+                    <div style="background:#1e293b;padding:15px;margin-top:12px;border-radius:10px;">
+                          <h3>${subject}</h3>
+                                <p>Study materials coming soon.</p>
+                                    </div>
+                                      `;
+                                      });
+  <div class="note-card">
+    <h3>Anatomy and Physiology</h3>
+      <p>Download study notes in PDF format.</p>
+        <a href="Notes/Anatomy_and_Physiology_Starter_Notes.pdf" download>
+            Download Notes
+              </a>
+              </div>                                    </script>
+</body>
+</html>
